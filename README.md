@@ -1,19 +1,14 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/observer-mobile.jpg">
+  <img src="./assets/observer.jpg" width="100%" alt="TINE126 — The Silent Observer, 01:26. Somewhere between human and machine, I am still curious. Intelligence, Automation, Creation, Unknown.">
+</picture>
 
-<img src="./assets/anonymous-transmission-banner.png" width="100%" alt="TINE126 — We are all anonymous" />
+<p align="center">
+  <a href="https://github.com/tine126">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:tine126@163.com">Email</a>
+  &nbsp; · &nbsp;
+  <a href="https://orcid.org/0009-0006-0388-7219">ORCID</a>
+</p>
 
-<br/>
-
-<img src="./assets/identity-deck.svg" width="100%" alt="T126 anonymous identity deck" />
-
-<br/>
-
-<a href="https://github.com/tine126"><img src="./assets/channel-github.svg" width="32%" alt="GitHub access key" /></a>&nbsp;
-<a href="mailto:tine126@163.com"><img src="./assets/channel-email.svg" width="32%" alt="Email access key" /></a>&nbsp;
-<a href="https://orcid.org/0009-0006-0388-7219"><img src="./assets/channel-orcid.svg" width="32%" alt="ORCID access key" /></a>
-
-<br/>
-
-<img src="./assets/deck-footer.svg" width="100%" alt="T126 identity deck checksum" />
-
-</div>
+<p align="center"><em>The night is still young.</em></p>
