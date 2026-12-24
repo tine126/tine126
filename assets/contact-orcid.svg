@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="104" viewBox="0 0 260 104" role="img" aria-labelledby="orcid-title">
+  <title id="orcid-title">TINE126 on ORCID</title>
+  <style>
+    @media (max-width: 185px) { text { font-size: 30px; } }
+  </style>
+  <rect width="260" height="104" fill="#0d1117"/>
+  <g fill="#edc58b">
+    <path opacity=".35" d="M53 35.5 92 35v1Zm154 0L168 35v1Z"/>
+    <path d="M99 32q0 3.5 3.5 3.5-3.5 0-3.5 3.5 0-3.5-3.5-3.5Q99 35.5 99 32Zm62 0q0 3.5 3.5 3.5-3.5 0-3.5 3.5 0-3.5-3.5-3.5Q161 35.5 161 32Z"/>
+  </g>
+  <g transform="translate(130 35.5)" stroke="#edc58b" fill="none">
+    <circle r="16.5" stroke-width="1.85"/>
+    <circle cx="-8" cy="-9" r="1.5" stroke="none" fill="#edc58b"/>
+    <path d="M-8-5V8M-3-5h4.5a6.5 6.5 0 0 1 0 13H-3Z" stroke-width="2.25"/>
+  </g>
+  <text x="130" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing=".5" fill="#f3eee5">ORCID</text>
+</svg>
